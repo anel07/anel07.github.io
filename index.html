@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Anne Raphaelle Jarme — GitHub Portfolio</title>
+  <meta name="description" content="GitHub Portfolio — Projects and contributions by Anne Raphaelle Jarme.">
+  <style>
+    :root{--accent:#ff66b2;--bg:#000000;color:#e6eef8}
+    html,body{height:100%}
+    body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial; margin:0; background:#000000; color:#e6eef8}
+    .container{max-width:960px;margin:40px auto;padding:28px}
+    header{display:flex;gap:18px;align-items:center}
+    .avatar{width:84px;height:84px;border-radius:14px;background:linear-gradient(135deg,var(--accent),#ff9fcf);display:flex;align-items:center;justify-content:center;font-weight:700;color:#081024}
+    h1{margin:0;font-size:28px}
+    .subheading{font-size:16px;color:#9aa7b8;margin-top:4px}
+    .lead{margin-top:6px;color:#cbd5e1}
+    .buttons{margin-top:10px}
+    .buttons a{display:inline-block;padding:8px 12px;border-radius:10px;text-decoration:none;margin-right:8px;background:#2e2e2e;color:#22c55e;box-shadow:0 2px 6px rgba(0,0,0,0.4)}
+    .card{background:#2e2e2e;padding:16px;border-radius:12px;margin-top:18px;box-shadow:0 4px 10px rgba(0,0,0,0.5)}
+    .card a{color:#22c55e}
+    pre{background:#161616;padding:12px;border-radius:8px;overflow:auto}
+    footer{margin-top:28px;font-size:14px;color:#9aa7b8}
+    footer a{color:#22c55e}
+    @media (max-width:680px){.container{margin:20px;padding:16px}.avatar{width:64px;height:64px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar">AR</div>
+      <div>
+        <h1>Anne Raphaelle Jarme</h1>
+        <div class="subheading">GitHub Portfolio — Showcasing projects in IT operations, automation, and documentation</div>
+        <div class="lead">IT Operations Analyst — Experienced in system analysis, monitoring, and process automation to ensure reliable IT services.<br>
+          GitHub: <a href="https://github.com/anel07" target="_blank">/anel07</a>
+        </div>
+        <div class="buttons">
+          <a href="https://github.com/anel07?tab=repositories" target="_blank">View repos</a>
+        </div>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2>Highlighted project — File Organizer Automation</h2>
+      <p><strong>What it is:</strong> A Python-based tool that automatically organizes files into categorized folders. 
+         <strong>Your role:</strong> Designed and implemented the automation logic to improve file management efficiency 
+         and reduce manual effort in daily operations.</p>
+      <p><strong>Quick links:</strong></p>
+      <ul>
+        <li><a href="https://github.com/anel07/file-organizer/blob/main/file_organizer.py" target="_blank">file_organizer.py</a></li>
+        <li><a href="https://github.com/anel07/file-organizer/blob/main/README.md" target="_blank">Project README</a></li>
+      </ul>
+
+      <h3>How to run locally</h3>
+      <pre>
+git clone https://github.com/anel07/file-organizer.git
+cd file-organizer
+python file_organizer.py
+      </pre>
+    </section>
+
+    <section class="card">
+      <h2>More projects</h2>
+      <ul id="more-projects">
+        <li><a href="https://github.com/anel07/it-operations-sops" target="_blank">IT Operations SOPs</a> — Documentation of IT processes and standard operating procedures</li>
+      </ul>
+    </section>
+
+    <footer>
+      <div><strong>Date of birth:</strong> 08/07/2000</div>
+      <div><strong>Degree:</strong> Bachelor of Science in Information Technology, specializing in Service Management and Business Analytics</div>
+      <div style="margin-top:8px">Contact: <a href="mailto:jarmeanne07@gmail.com">jarmeanne07@gmail.com</a></div>
+    </footer>
+  </div>
+</body>
+</html>
